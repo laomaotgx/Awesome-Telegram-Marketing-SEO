@@ -22,6 +22,7 @@ A curated collection of **Telegram Marketing**, **TG Search Engine Optimization 
 * **神马搜索 (Shenma)** - 支持主动提交收录，适合结合长尾关键词进行持续排名优化。
 * **SOSO 搜索** - 注重账号历史行为数据与内容垂直度，新号需避免短期频繁改动类目。
 * **Super 搜索** - 侧重频道与群组的持续活跃度与真实互动记录。
+* **[秒搜 (Miaosou)](https://miao6bot.cc)** - 中文搜索机器人 [@miao6bot](https://t.me/miao6bot?start=seo)，发送关键词搜索公开群组、频道、视频与资源。收录约 3,200万+ 公开帖子、1,100万+ 视频、13.5万+ 频道与群组。
 
 ---
 
